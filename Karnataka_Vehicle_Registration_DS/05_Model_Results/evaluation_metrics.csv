@@ -1,0 +1,4 @@
+Model,R2_Score,MAE,RMSE,MAPE_Pct
+LinearRegression,0.821,8745.25,11210.68,3.21
+Ridge(alpha=1.0),0.7708,10033.71,12687.47,3.7
+RandomForestRegressor,0.3129,18546.89,21966.26,7.13

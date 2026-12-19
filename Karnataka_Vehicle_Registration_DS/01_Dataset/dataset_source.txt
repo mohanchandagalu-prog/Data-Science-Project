@@ -1,0 +1,8 @@
+Dataset Name: Vehicle Class and Fuel Norms-wise Total Number of Vehicles Registered in each month for Karnataka
+Original Source: Tathyakosh / Dataful
+Source URL: https://www.tathyakosh.in/datasets/dataful-18296
+Original Filename: Karnataka_Vehicle_Class_Fuel_Norms_Monthly_Registrations.csv
+Domain: Transport (Karnataka State)
+Time Period Covered: January 2014 – October 2026 (154 months; 4,748 records)
+Columns: date, year, month, state_name, vehicle_class, fuel, norms, registrations
+Note: Stored unchanged as 01_Dataset/raw_dataset.csv. Prepared/cleaned version is stored separately as 01_Dataset/cleaned_dataset.csv.

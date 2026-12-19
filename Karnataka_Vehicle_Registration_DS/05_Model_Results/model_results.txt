@@ -1,0 +1,25 @@
+KARNATAKA VEHICLE REGISTRATION FORECASTING - MODEL RESULTS
+============================================================
+Training observations (non-COVID pre-split): 114
+Test observations (last 15% chronological) : 24
+
+Model Comparison:
+                Model  R2_Score      MAE     RMSE  MAPE_Pct
+     LinearRegression    0.8210  8745.25 11210.68      3.21
+     Ridge(alpha=1.0)    0.7708 10033.71 12687.47      3.70
+RandomForestRegressor    0.3129 18546.89 21966.26      7.13
+
+12-Month Forecast (LinearRegression):
+   Month  Forecast
+Nov 2026    288028
+Dec 2026    260399
+Jan 2027    262584
+Feb 2027    257957
+Mar 2027    293184
+Apr 2027    276331
+May 2027    269214
+Jun 2027    261179
+Jul 2027    261368
+Aug 2027    277542
+Sep 2027    278848
+Oct 2027    315147
